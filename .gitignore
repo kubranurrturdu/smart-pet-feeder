@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sunucu calisirken olusan dosyalar
+server/feed_logs.csv
+server/events.csv
+server/config.json
+server/arsiv/
+
+# Isletim sistemi
+.DS_Store
+Thumbs.db
